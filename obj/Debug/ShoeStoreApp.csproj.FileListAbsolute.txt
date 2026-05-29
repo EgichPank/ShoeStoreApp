@@ -1,0 +1,17 @@
+C:\Users\kul69\source\repos\ShoeStoreApp\ShoeStoreApp\bin\Debug\ShoeStoreApp.exe.config
+C:\Users\kul69\source\repos\ShoeStoreApp\ShoeStoreApp\bin\Debug\ShoeStoreApp.exe
+C:\Users\kul69\source\repos\ShoeStoreApp\ShoeStoreApp\bin\Debug\ShoeStoreApp.pdb
+C:\Users\kul69\source\repos\ShoeStoreApp\ShoeStoreApp\obj\Debug\ShoeStoreApp.csproj.AssemblyReference.cache
+C:\Users\kul69\source\repos\ShoeStoreApp\ShoeStoreApp\obj\Debug\MainWindow.baml
+C:\Users\kul69\source\repos\ShoeStoreApp\ShoeStoreApp\obj\Debug\ProductsWindow.baml
+C:\Users\kul69\source\repos\ShoeStoreApp\ShoeStoreApp\obj\Debug\MainWindow.g.cs
+C:\Users\kul69\source\repos\ShoeStoreApp\ShoeStoreApp\obj\Debug\ProductsWindow.g.cs
+C:\Users\kul69\source\repos\ShoeStoreApp\ShoeStoreApp\obj\Debug\App.g.cs
+C:\Users\kul69\source\repos\ShoeStoreApp\ShoeStoreApp\obj\Debug\ShoeStoreApp_MarkupCompile.cache
+C:\Users\kul69\source\repos\ShoeStoreApp\ShoeStoreApp\obj\Debug\ShoeStoreApp.g.resources
+C:\Users\kul69\source\repos\ShoeStoreApp\ShoeStoreApp\obj\Debug\ShoeStoreApp.Properties.Resources.resources
+C:\Users\kul69\source\repos\ShoeStoreApp\ShoeStoreApp\obj\Debug\ShoeStoreApp.csproj.GenerateResource.cache
+C:\Users\kul69\source\repos\ShoeStoreApp\ShoeStoreApp\obj\Debug\ShoeStoreApp.csproj.CoreCompileInputs.cache
+C:\Users\kul69\source\repos\ShoeStoreApp\ShoeStoreApp\obj\Debug\ShoeStoreApp.exe
+C:\Users\kul69\source\repos\ShoeStoreApp\ShoeStoreApp\obj\Debug\ShoeStoreApp.pdb
+C:\Users\kul69\source\repos\ShoeStoreApp\ShoeStoreApp\obj\Debug\ShoeStoreApp.exe.config
